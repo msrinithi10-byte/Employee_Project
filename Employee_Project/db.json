@@ -1,0 +1,12 @@
+{
+    "Employee":[
+          {
+        "username":"srinithi",
+        "password":"sri123"
+    },
+    {
+       "username":"kumar",
+        "password":"Kumar123"  
+    }
+    ]
+}
